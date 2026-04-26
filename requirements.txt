@@ -1,0 +1,6 @@
+fastapi
+pymongo
+motor
+python-jose 
+passlib[bcrypt]
+python-dotenv
